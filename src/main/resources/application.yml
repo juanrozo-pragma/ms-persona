@@ -1,0 +1,14 @@
+server:
+  port: 8084
+spring:
+  r2dbc:
+    url: r2dbc:mysql://localhost:3306/persona?useSSL=false&allowPublicKeyRetrieval=true
+    username: usr_persona
+    password: Admin123456
+    pool:
+      enabled: true
+      initial-size: 5
+      max-size: 10
+ms:
+  bootcamp:
+    url: http://localhost:8082

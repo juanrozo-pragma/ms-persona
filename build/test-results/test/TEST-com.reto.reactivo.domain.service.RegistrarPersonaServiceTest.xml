@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.reto.reactivo.domain.service.RegistrarPersonaServiceTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-03-12T02:27:44" hostname="JUAN-ROZO.local" time="0.004">
+  <properties/>
+  <testcase name="correoDuplicado()" classname="com.reto.reactivo.domain.service.RegistrarPersonaServiceTest" time="0.001"/>
+  <testcase name="documentoDuplicado()" classname="com.reto.reactivo.domain.service.RegistrarPersonaServiceTest" time="0.0"/>
+  <testcase name="registroExitoso()" classname="com.reto.reactivo.domain.service.RegistrarPersonaServiceTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

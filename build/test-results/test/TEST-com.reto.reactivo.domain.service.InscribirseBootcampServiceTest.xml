@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.reto.reactivo.domain.service.InscribirseBootcampServiceTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-03-12T02:27:43" hostname="JUAN-ROZO.local" time="0.522">
+  <properties/>
+  <testcase name="fechasSolapadas()" classname="com.reto.reactivo.domain.service.InscribirseBootcampServiceTest" time="0.511"/>
+  <testcase name="bootcampNoExiste()" classname="com.reto.reactivo.domain.service.InscribirseBootcampServiceTest" time="0.002"/>
+  <testcase name="personaNoExiste()" classname="com.reto.reactivo.domain.service.InscribirseBootcampServiceTest" time="0.001"/>
+  <testcase name="inscripcionExitosa()" classname="com.reto.reactivo.domain.service.InscribirseBootcampServiceTest" time="0.002"/>
+  <testcase name="personaMaximoInscripciones()" classname="com.reto.reactivo.domain.service.InscribirseBootcampServiceTest" time="0.001"/>
+  <testcase name="personaYaInscrita()" classname="com.reto.reactivo.domain.service.InscribirseBootcampServiceTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
